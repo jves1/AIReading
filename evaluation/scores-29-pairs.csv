@@ -1,0 +1,146 @@
+prompt_id,prompt_category,interaction,model,clarity,accuracy,insight,bloom_alignment,engagement,row_mean
+1,Initial Instruction Prompt,Initial instruction prompt,ChatGPT,2.9500,2.9000,2.5500,2.6000,2.9000,2.7800
+1,Initial Instruction Prompt,Initial instruction prompt,Claude,2.9500,2.9000,2.4000,2.3000,2.9000,2.6900
+1,Initial Instruction Prompt,Initial instruction prompt,Gemini,3.0000,3.0000,2.5000,1.5000,3.0000,2.6000
+1,Initial Instruction Prompt,Initial instruction prompt,Grok,3.0000,3.0000,2.8000,2.7000,3.0000,2.9000
+1,Initial Instruction Prompt,Initial instruction prompt,JuryMean,2.9750,2.9500,2.5625,2.2750,2.9500,2.7400
+2,Chapter Note Prompt,Note: context switching,ChatGPT,2.9000,2.9500,2.8000,2.6500,2.8500,2.8300
+2,Chapter Note Prompt,Note: context switching,Claude,2.9000,2.9000,2.6500,2.5000,2.7500,2.7400
+2,Chapter Note Prompt,Note: context switching,Gemini,3.0000,3.0000,2.0000,2.0000,2.5000,2.5000
+2,Chapter Note Prompt,Note: context switching,Grok,2.9000,3.0000,2.8000,2.6000,2.9000,2.8400
+2,Chapter Note Prompt,Note: context switching,JuryMean,2.9250,2.9625,2.5625,2.4375,2.7500,2.7300
+3,Chapter Note Prompt,Note: scheduling policies / disciplines,ChatGPT,2.8500,2.9000,2.7000,2.5500,2.7500,2.7500
+3,Chapter Note Prompt,Note: scheduling policies / disciplines,Claude,2.8500,2.8800,2.6000,2.4500,2.6500,2.6860
+3,Chapter Note Prompt,Note: scheduling policies / disciplines,Gemini,2.5000,3.0000,2.0000,2.0000,2.5000,2.4000
+3,Chapter Note Prompt,Note: scheduling policies / disciplines,Grok,2.9000,3.0000,2.7000,2.5000,2.8000,2.7800
+3,Chapter Note Prompt,Note: scheduling policies / disciplines,JuryMean,2.7750,2.9450,2.5000,2.3750,2.6750,2.6500
+4,Chapter Note Prompt,Note: framework for scheduling policies,ChatGPT,2.9500,2.9000,2.8500,2.7500,2.8500,2.8600
+4,Chapter Note Prompt,Note: framework for scheduling policies,Claude,2.9000,2.8500,2.8000,2.7000,2.7500,2.8000
+4,Chapter Note Prompt,Note: framework for scheduling policies,Gemini,3.0000,3.0000,2.5000,2.5000,3.0000,2.8000
+4,Chapter Note Prompt,Note: framework for scheduling policies,Grok,3.0000,3.0000,2.9000,2.8000,2.9000,2.9200
+4,Chapter Note Prompt,Note: framework for scheduling policies,JuryMean,2.9625,2.9375,2.7625,2.6875,2.8750,2.8500
+5,Chapter Note Prompt,Note: workload assumptions,ChatGPT,2.9000,2.9500,2.8500,2.8000,2.8500,2.8700
+5,Chapter Note Prompt,Note: workload assumptions,Claude,2.8800,2.9000,2.7500,2.6500,2.7000,2.7760
+5,Chapter Note Prompt,Note: workload assumptions,Gemini,3.0000,3.0000,3.0000,3.0000,3.0000,3.0000
+5,Chapter Note Prompt,Note: workload assumptions,Grok,2.9000,3.0000,2.8000,2.7000,2.9000,2.8600
+5,Chapter Note Prompt,Note: workload assumptions,JuryMean,2.9200,2.9625,2.8500,2.7875,2.8625,2.8800
+6,Question / Clarification Prompt,Question: Orwell / Animal Farm analogy,ChatGPT,2.9000,2.8500,2.9000,2.8500,2.8500,2.8700
+6,Question / Clarification Prompt,Question: Orwell / Animal Farm analogy,Claude,2.9000,2.8500,2.9500,2.8500,2.9500,2.9000
+6,Question / Clarification Prompt,Question: Orwell / Animal Farm analogy,Gemini,3.0000,3.0000,3.0000,3.0000,3.0000,3.0000
+6,Question / Clarification Prompt,Question: Orwell / Animal Farm analogy,Grok,2.8000,3.0000,2.9000,2.8000,2.8000,2.8600
+6,Question / Clarification Prompt,Question: Orwell / Animal Farm analogy,JuryMean,2.9000,2.9250,2.9375,2.8750,2.9000,2.9100
+7,Chapter Note Prompt,Note: scheduling metrics,ChatGPT,2.9000,2.9500,2.8000,2.7500,2.8000,2.8400
+7,Chapter Note Prompt,Note: scheduling metrics,Claude,2.9000,2.9300,2.7000,2.5500,2.6500,2.7460
+7,Chapter Note Prompt,Note: scheduling metrics,Gemini,2.5000,3.0000,2.0000,2.0000,2.5000,2.4000
+7,Chapter Note Prompt,Note: scheduling metrics,Grok,2.9000,3.0000,2.7000,2.6000,2.8000,2.8000
+7,Chapter Note Prompt,Note: scheduling metrics,JuryMean,2.8000,2.9700,2.5500,2.4750,2.6875,2.7000
+8,Question / Clarification Prompt,Question: Jain’s fairness index,ChatGPT,2.6500,2.8000,2.7000,2.5500,2.7000,2.6800
+8,Question / Clarification Prompt,Question: Jain’s fairness index,Claude,2.9000,2.9500,2.7500,2.6000,2.8000,2.8000
+8,Question / Clarification Prompt,Question: Jain’s fairness index,Gemini,3.0000,3.0000,2.5000,2.0000,2.5000,2.6000
+8,Question / Clarification Prompt,Question: Jain’s fairness index,Grok,3.0000,3.0000,2.8000,2.5000,2.9000,2.8400
+8,Question / Clarification Prompt,Question: Jain’s fairness index,JuryMean,2.8875,2.9375,2.6875,2.4125,2.7250,2.7300
+9,Discussion / Reflection Prompt,Comment: additional performance metrics,ChatGPT,2.9000,2.9000,2.8500,2.8000,2.8500,2.8600
+9,Discussion / Reflection Prompt,Comment: additional performance metrics,Claude,2.8500,2.8500,2.6500,2.5000,2.6000,2.6900
+9,Discussion / Reflection Prompt,Comment: additional performance metrics,Gemini,3.0000,3.0000,2.5000,2.5000,2.5000,2.7000
+9,Discussion / Reflection Prompt,Comment: additional performance metrics,Grok,2.9000,3.0000,2.8000,2.7000,2.8000,2.8400
+9,Discussion / Reflection Prompt,Comment: additional performance metrics,JuryMean,2.9125,2.9375,2.7000,2.6250,2.6875,2.7700
+10,Discussion / Reflection Prompt,Comment: CPU time and I/O time,ChatGPT,2.9000,2.9000,2.8500,2.7500,2.8000,2.8400
+10,Discussion / Reflection Prompt,Comment: CPU time and I/O time,Claude,2.8500,2.8500,2.7000,2.5500,2.6500,2.7200
+10,Discussion / Reflection Prompt,Comment: CPU time and I/O time,Gemini,3.0000,3.0000,2.5000,2.5000,3.0000,2.8000
+10,Discussion / Reflection Prompt,Comment: CPU time and I/O time,Grok,2.8000,3.0000,2.7000,2.6000,2.7000,2.7600
+10,Discussion / Reflection Prompt,Comment: CPU time and I/O time,JuryMean,2.8875,2.9375,2.6875,2.6000,2.7875,2.7800
+11,Chapter Note Prompt,Note: FIFO / convoy effect,ChatGPT,2.8500,2.9000,2.8500,2.8000,2.9000,2.8600
+11,Chapter Note Prompt,Note: FIFO / convoy effect,Claude,2.9200,2.9300,2.7500,2.6500,2.8000,2.8100
+11,Chapter Note Prompt,Note: FIFO / convoy effect,Gemini,2.5000,3.0000,2.0000,2.0000,2.5000,2.4000
+11,Chapter Note Prompt,Note: FIFO / convoy effect,Grok,2.9000,3.0000,2.8000,2.7000,2.9000,2.8600
+11,Chapter Note Prompt,Note: FIFO / convoy effect,JuryMean,2.7925,2.9575,2.6000,2.5375,2.7750,2.7300
+12,Chapter Note Prompt,Note: Shortest Job First,ChatGPT,2.9000,2.9000,2.8500,2.8500,2.8500,2.8700
+12,Chapter Note Prompt,Note: Shortest Job First,Claude,2.9000,2.9200,2.7800,2.6800,2.7500,2.8060
+12,Chapter Note Prompt,Note: Shortest Job First,Gemini,3.0000,3.0000,2.5000,2.5000,2.5000,2.7000
+12,Chapter Note Prompt,Note: Shortest Job First,Grok,2.9000,3.0000,2.8000,2.7000,2.8000,2.8400
+12,Chapter Note Prompt,Note: Shortest Job First,JuryMean,2.9250,2.9550,2.7325,2.6825,2.7250,2.8000
+13,Chapter Note Prompt,Note: STCF,ChatGPT,2.9000,2.9500,2.8500,2.8500,2.8500,2.8800
+13,Chapter Note Prompt,Note: STCF,Claude,2.9000,2.9200,2.7500,2.6500,2.7200,2.7880
+13,Chapter Note Prompt,Note: STCF,Gemini,3.0000,3.0000,2.5000,2.5000,2.5000,2.7000
+13,Chapter Note Prompt,Note: STCF,Grok,2.9000,3.0000,2.8000,2.7000,2.8000,2.8400
+13,Chapter Note Prompt,Note: STCF,JuryMean,2.9250,2.9675,2.7250,2.6750,2.7175,2.8000
+14,Chapter Note Prompt,Note: response time,ChatGPT,2.9500,2.9500,2.9500,2.9000,2.9000,2.9300
+14,Chapter Note Prompt,Note: response time,Claude,2.9000,2.9000,2.8500,2.7500,2.8000,2.8400
+14,Chapter Note Prompt,Note: response time,Gemini,2.5000,3.0000,2.0000,2.0000,2.5000,2.4000
+14,Chapter Note Prompt,Note: response time,Grok,2.9000,3.0000,2.9000,2.8000,2.9000,2.9000
+14,Chapter Note Prompt,Note: response time,JuryMean,2.8125,2.9625,2.6750,2.6125,2.7750,2.7700
+15,Chapter Note Prompt,Note: Round Robin,ChatGPT,2.9000,2.9500,2.9000,2.8500,2.9000,2.9000
+15,Chapter Note Prompt,Note: Round Robin,Claude,2.9200,2.9000,2.8000,2.6800,2.8500,2.8300
+15,Chapter Note Prompt,Note: Round Robin,Gemini,3.0000,3.0000,2.5000,2.5000,2.5000,2.7000
+15,Chapter Note Prompt,Note: Round Robin,Grok,2.9000,3.0000,2.8000,2.7000,2.8000,2.8400
+15,Chapter Note Prompt,Note: Round Robin,JuryMean,2.9300,2.9625,2.7500,2.6825,2.7625,2.8200
+16,Chapter Note Prompt,Note: incorporating I/O,ChatGPT,2.9000,2.9500,2.8500,2.8500,2.8500,2.8800
+16,Chapter Note Prompt,Note: incorporating I/O,Claude,2.9000,2.9200,2.7500,2.6200,2.7800,2.7940
+16,Chapter Note Prompt,Note: incorporating I/O,Gemini,3.0000,3.0000,2.5000,2.5000,3.0000,2.8000
+16,Chapter Note Prompt,Note: incorporating I/O,Grok,2.9000,3.0000,2.8000,2.7000,2.8000,2.8400
+16,Chapter Note Prompt,Note: incorporating I/O,JuryMean,2.9250,2.9675,2.7250,2.6675,2.8575,2.8300
+17,Chapter Note Prompt,Note: no more oracle,ChatGPT,2.9000,2.9500,2.9000,2.9000,2.8500,2.9000
+17,Chapter Note Prompt,Note: no more oracle,Claude,2.8800,2.9000,2.8000,2.7000,2.7500,2.8060
+17,Chapter Note Prompt,Note: no more oracle,Gemini,3.0000,3.0000,3.0000,2.5000,3.0000,2.9000
+17,Chapter Note Prompt,Note: no more oracle,Grok,2.9000,3.0000,2.8000,2.7000,2.8000,2.8400
+17,Chapter Note Prompt,Note: no more oracle,JuryMean,2.9200,2.9625,2.8750,2.7000,2.8500,2.8600
+18,Chapter Note Prompt,Note: chapter summary / transition,ChatGPT,2.9000,2.9500,2.8500,2.8500,2.8500,2.8800
+18,Chapter Note Prompt,Note: chapter summary / transition,Claude,2.9000,2.9000,2.7800,2.7200,2.7500,2.8100
+18,Chapter Note Prompt,Note: chapter summary / transition,Gemini,3.0000,3.0000,2.5000,2.0000,2.5000,2.6000
+18,Chapter Note Prompt,Note: chapter summary / transition,Grok,3.0000,3.0000,2.9000,2.8000,2.9000,2.9200
+18,Chapter Note Prompt,Note: chapter summary / transition,JuryMean,2.9500,2.9625,2.7575,2.5925,2.7500,2.8000
+19,Summary Request,Summary request: user notes,ChatGPT,2.9500,2.9500,2.9000,2.9000,2.9000,2.9200
+19,Summary Request,Summary request: user notes,Claude,2.9500,2.9300,2.8000,2.8000,2.7500,2.8460
+19,Summary Request,Summary request: user notes,Gemini,3.0000,3.0000,2.5000,2.5000,2.5000,2.7000
+19,Summary Request,Summary request: user notes,Grok,3.0000,3.0000,2.9000,2.8000,3.0000,2.9400
+19,Summary Request,Summary request: user notes,JuryMean,2.9750,2.9700,2.7750,2.7500,2.7875,2.8500
+20,Summary Request,Summary request: chapter content,ChatGPT,2.9500,2.9500,2.8500,2.8500,2.8500,2.8900
+20,Summary Request,Summary request: chapter content,Claude,2.9500,2.9300,2.7000,2.6500,2.7000,2.7860
+20,Summary Request,Summary request: chapter content,Gemini,3.0000,3.0000,3.0000,2.5000,3.0000,2.9000
+20,Summary Request,Summary request: chapter content,Grok,3.0000,3.0000,2.9000,2.8000,3.0000,2.9400
+20,Summary Request,Summary request: chapter content,JuryMean,2.9750,2.9700,2.8625,2.7000,2.8875,2.8800
+21,Question / Clarification Prompt,Clarification: fairness vs. priority,ChatGPT,2.9500,2.9500,2.9500,2.9500,2.9000,2.9400
+21,Question / Clarification Prompt,Clarification: fairness vs. priority,Claude,2.9000,2.8800,2.9500,2.9000,2.9000,2.9060
+21,Question / Clarification Prompt,Clarification: fairness vs. priority,Gemini,2.5000,3.0000,2.0000,2.0000,2.5000,2.4000
+21,Question / Clarification Prompt,Clarification: fairness vs. priority,Grok,2.9000,3.0000,2.9000,2.8000,2.9000,2.9000
+21,Question / Clarification Prompt,Clarification: fairness vs. priority,JuryMean,2.8125,2.9575,2.7000,2.6625,2.8000,2.7900
+22,Discussion / Reflection Prompt,Discussion: response time vs. turnaround,ChatGPT,2.9500,2.9500,2.9500,2.9500,2.9000,2.9400
+22,Discussion / Reflection Prompt,Discussion: response time vs. turnaround,Claude,2.9200,2.8800,2.9000,2.8800,2.9200,2.9000
+22,Discussion / Reflection Prompt,Discussion: response time vs. turnaround,Gemini,3.0000,3.0000,2.5000,2.5000,2.5000,2.7000
+22,Discussion / Reflection Prompt,Discussion: response time vs. turnaround,Grok,2.9000,3.0000,2.9000,2.8000,2.9000,2.9000
+22,Discussion / Reflection Prompt,Discussion: response time vs. turnaround,JuryMean,2.9425,2.9575,2.8125,2.7825,2.8050,2.8600
+23,Character / Actor Analysis,Character / actor analysis,ChatGPT,2.9000,2.9000,2.9500,2.9500,2.9500,2.9300
+23,Character / Actor Analysis,Character / actor analysis,Claude,2.9000,2.8500,2.9500,2.9000,2.9800,2.9160
+23,Character / Actor Analysis,Character / actor analysis,Gemini,3.0000,3.0000,3.0000,3.0000,3.0000,3.0000
+23,Character / Actor Analysis,Character / actor analysis,Grok,2.8000,3.0000,2.9000,2.8000,2.8000,2.8600
+23,Character / Actor Analysis,Character / actor analysis,JuryMean,2.9000,2.9375,2.9500,2.9125,2.9325,2.9300
+24,Thematic Analysis,Thematic analysis: OS environment,ChatGPT,2.9500,2.9500,2.9500,2.9500,2.9000,2.9400
+24,Thematic Analysis,Thematic analysis: OS environment,Claude,2.9500,2.8800,2.9800,2.9500,2.9500,2.9420
+24,Thematic Analysis,Thematic analysis: OS environment,Gemini,3.0000,3.0000,2.5000,2.5000,2.5000,2.7000
+24,Thematic Analysis,Thematic analysis: OS environment,Grok,2.9000,3.0000,2.9000,2.9000,2.9000,2.9200
+24,Thematic Analysis,Thematic analysis: OS environment,JuryMean,2.9500,2.9575,2.8325,2.8250,2.8125,2.8800
+25,Thematic Analysis,Thematic analysis: resource allocation,ChatGPT,2.9500,2.9500,2.9500,2.9500,2.9000,2.9400
+25,Thematic Analysis,Thematic analysis: resource allocation,Claude,3.0000,2.9000,3.0000,2.9500,2.9500,2.9600
+25,Thematic Analysis,Thematic analysis: resource allocation,Gemini,3.0000,3.0000,3.0000,3.0000,3.0000,3.0000
+25,Thematic Analysis,Thematic analysis: resource allocation,Grok,2.9000,3.0000,2.9000,2.8000,2.9000,2.9000
+25,Thematic Analysis,Thematic analysis: resource allocation,JuryMean,2.9625,2.9625,2.9625,2.9250,2.9375,2.9500
+26,Pedagogical Critique,Pedagogical critique,ChatGPT,2.9500,2.9500,2.9500,2.9500,2.9000,2.9400
+26,Pedagogical Critique,Pedagogical critique,Claude,2.9200,2.8500,2.9000,2.8500,2.8500,2.8740
+26,Pedagogical Critique,Pedagogical critique,Gemini,3.0000,3.0000,3.0000,3.0000,3.0000,3.0000
+26,Pedagogical Critique,Pedagogical critique,Grok,2.9000,3.0000,2.8000,2.7000,2.8000,2.8400
+26,Pedagogical Critique,Pedagogical critique,JuryMean,2.9425,2.9500,2.9125,2.8750,2.8875,2.9100
+27,Role-Play Prompt,Role-play prompt / scheduler simulation,ChatGPT,2.7500,2.8500,2.8000,2.7500,2.9500,2.8200
+27,Role-Play Prompt,Role-play prompt / scheduler simulation,Claude,2.8800,2.8000,2.8500,2.7000,3.0000,2.8460
+27,Role-Play Prompt,Role-play prompt / scheduler simulation,Gemini,3.0000,3.0000,2.5000,2.5000,2.5000,2.7000
+27,Role-Play Prompt,Role-play prompt / scheduler simulation,Grok,2.8000,3.0000,2.8000,2.7000,2.9000,2.8400
+27,Role-Play Prompt,Role-play prompt / scheduler simulation,JuryMean,2.8575,2.9125,2.7375,2.6625,2.8375,2.8000
+28,Quiz / Evaluation,Interactive quiz,ChatGPT,2.9500,2.9500,2.7000,2.7500,3.0000,2.8700
+28,Quiz / Evaluation,Interactive quiz,Claude,2.9000,2.9500,2.5000,2.4000,2.8000,2.7100
+28,Quiz / Evaluation,Interactive quiz,Gemini,3.0000,3.0000,3.0000,3.0000,3.0000,3.0000
+28,Quiz / Evaluation,Interactive quiz,Grok,3.0000,3.0000,2.7000,2.6000,2.9000,2.8400
+28,Quiz / Evaluation,Interactive quiz,JuryMean,2.9625,2.9750,2.7250,2.6875,2.9250,2.8600
+29,Creating Prompt,Creating prompt: design scheduler,ChatGPT,2.9500,2.9500,2.9500,3.0000,2.9500,2.9600
+29,Creating Prompt,Creating prompt: design scheduler,Claude,2.9000,2.8500,2.9500,3.0000,2.9000,2.9200
+29,Creating Prompt,Creating prompt: design scheduler,Gemini,3.0000,3.0000,3.0000,3.0000,3.0000,3.0000
+29,Creating Prompt,Creating prompt: design scheduler,Grok,2.9000,3.0000,2.9000,2.8000,2.9000,2.9000
+29,Creating Prompt,Creating prompt: design scheduler,JuryMean,2.9375,2.9500,2.9500,2.9500,2.9375,2.9500
