@@ -30,11 +30,11 @@ This repository does **not** host OSTEP PDFs or any other copyrighted textbook o
 
 The original public files on this repository were literary and physics protocol illustrations:
 
-- `examples-archived/AI Assisted Reading Interactions Assessment.pdf`
-- `examples-archived/AI Assisted Reading Prompt Engineering Guide V5.pdf`
-- `examples-archived/Chapters 1-6 The Great Gatsby V2 Log.pdf`
-- `examples-archived/Chapters 7-9 The Great Gatsby V2 Log.pdf`
-- `examples-archived/Reading Textbook Mechanical Universe Chapter 2 V4.pdf`
+- `examples-archive/AI Assisted Reading Interactions Assessment.pdf`
+- `examples-archive/AI Assisted Reading Prompt Engineering Guide V5.pdf`
+- `examples-archive/Chapters 1-6 The Great Gatsby V2 Log.pdf`
+- `examples-archive/Chapters 7-9 The Great Gatsby V2 Log.pdf`
+- `examples-archive/Reading Textbook Mechanical Universe Chapter 2 V4.pdf`
 
 Those files are **not** part of the NSSA analysis. They remain available only as earlier examples of the same reading protocol.
 
